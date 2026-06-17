@@ -1,0 +1,6 @@
+{
+  "name": "ADV-CLR Support System",
+  "description": "ระบบจัดการใบขอเบิกเงินทดรองจ่าย (ADV) และใบเคลียร์ยอดเงินสะสม (CLR) สำหรับพนักงาน ฝ่ายบัญชี และผู้อนุมัติ พร้อมพิมพ์สลิปและตรวจสอบสิทธิ์ด้วยรหัส PIN",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
